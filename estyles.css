@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e6ffe6;
+    margin: 0;
+    padding: 2em;
+    color: #2e662e;
+  }
+  h1 {
+    color: #3c8d3c;
+  }
+  button {
+    background: #6fd36f;
+    color: #fff;
+    border: none;
+    padding: 0.7em 1.2em;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  #oferta {
+    margin-top: 1em;
+    font-weight: bold;
+  }
